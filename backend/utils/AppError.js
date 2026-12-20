@@ -1,0 +1,13 @@
+class AppError extends Error {
+  constructor(statusCode, message, code = "APP_ERROR", details = undefined) {
+    super(message);
+    this.name = "AppError";
+    this.statusCode = statusCode;
+    this.status = statusCode;
+    this.code = code;
+    this.details = details;
+    Error.captureStackTrace?.(this, this.constructor);
+  }
+}
+
+module.exports = AppError;
