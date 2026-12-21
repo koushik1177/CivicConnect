@@ -1,6 +1,5 @@
 # CivicConnect AI – Smart Civic Issue Reporting & Resolution Platform
 
-[![CI](https://github.com/koushik1177/CivicConnect-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/koushik1177/CivicConnect-AI/actions/workflows/ci.yml)
 ![Backend Coverage](https://img.shields.io/badge/backend%20coverage-88%25-brightgreen)
 ![Node](https://img.shields.io/badge/node-%3E%3D22-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
